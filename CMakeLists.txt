@@ -10,11 +10,6 @@ option(UPDATE_TRANSLATIONS "Update source translation translations/*.ts files" O
 
 include(GNUInstallDirs)
 
-set(CMAKE_AUTOMOC ON)
-set(CMAKE_AUTOUIC ON)
-set(CMAKE_AUTORCC ON)
-set(CMAKE_INCLUDE_CURRENT_DIR ON)
-
 set(CPP_FILES
     aboutdialog/lxqtaboutdialog.cpp
     aboutdialog/technicalinfo.cpp
@@ -30,9 +25,6 @@ set(UI_FILES
 set(LXQT_MINIMUM_VERSION "2.5.0")
 
 find_package(lxqt ${LXQT_MINIMUM_VERSION} REQUIRED)
-
-include(LXQtPreventInSourceBuilds)
-include(LXQtCompilerSettings NO_POLICY_SCOPE)
 
 ## Patch Version
 set(LXQT_ABOUT_PATCH_VERSION 0)
