@@ -18,7 +18,7 @@
         <location filename="../aboutdialog/lxqtaboutdialog.cpp" line="106"/>
         <source>LXQt would not have been possible without the &lt;a %1&gt;Razor-qt&lt;/a&gt; project and its many contributors.</source>
         <comment>About dialog, &apos;About&apos; tab text</comment>
-        <translation>LXQt &lt;a %1&gt;Razor-qt&lt;/a&gt; жобасы мен оның көптеген қатысушыларынсыз мүмкін болмас еді.</translation>
+        <translation>LXQt жобасының жасалуына &lt;a %1&gt;Razor-qt&lt;/a&gt; жобасы мен оның көптеген қатысушысы үлес қосты.</translation>
     </message>
     <message>
         <location filename="../aboutdialog/lxqtaboutdialog.cpp" line="108"/>
@@ -30,7 +30,7 @@
         <location filename="../aboutdialog/lxqtaboutdialog.cpp" line="110"/>
         <source>Homepage: %1</source>
         <comment>About dialog, &apos;About&apos; tab text</comment>
-        <translation>Үй парағы: %1</translation>
+        <translation>Басты беті: %1</translation>
     </message>
     <message>
         <location filename="../aboutdialog/lxqtaboutdialog.cpp" line="112"/>
@@ -54,13 +54,13 @@
         <location filename="../aboutdialog/lxqtaboutdialog.cpp" line="126"/>
         <source>LXQt is developed by the &lt;a %1&gt;LXQt Team and contributors&lt;/a&gt;.</source>
         <comment>About dialog, &apos;Authors&apos; tab text</comment>
-        <translation>LXQt-ны &lt;a %1&gt;LXQt командасы мен қатысушылары&lt;/a&gt; әзірлейді.</translation>
+        <translation>LXQt жобасын &lt;a %1&gt;LXQt командасы мен қатысушылары&lt;/a&gt; әзірлейді.</translation>
     </message>
     <message>
         <location filename="../aboutdialog/lxqtaboutdialog.cpp" line="128"/>
         <source>If you are interested in working with our development team, &lt;a %1&gt;join us&lt;/a&gt;.</source>
         <comment>About dialog, &apos;Authors&apos; tab text</comment>
-        <translation>Егер біздің әзірлеушілер командамызбен жұмыс істеуге қызығушылық танытсаңыз, &lt;a %1&gt;бізге қосылыңыз&lt;/a&gt;.</translation>
+        <translation>Әзірлеушілер тобымен бірге жұмыс істегіңіз келсе, &lt;a %1&gt;бізге қосылыңыз&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../aboutdialog/lxqtaboutdialog.cpp" line="145"/>
@@ -72,7 +72,7 @@
         <location filename="../aboutdialog/lxqtaboutdialog.cpp" line="152"/>
         <source>LXQt is translated into many languages thanks to the work of the translation teams all over the world. Translations can be done in &lt;a %1&gt;LXQt-Weblate&lt;/a&gt;.</source>
         <comment>About dialog, &apos;Translations&apos; tab text</comment>
-        <translation>Бүкіл әлемдегі аудармашылар топтарының жұмысының арқасында LXQt көптеген тілдерге аударылған. Аудармаларды &lt;a %1&gt;LXQt-Weblate&lt;/a&gt; ішінде жасауға болады.</translation>
+        <translation>Әлемнің түкпір-түкпіріндегі аударма топтары LXQt жобасын көптеген тілге аударды. Аудармаға &lt;a %1&gt;LXQt-Weblate&lt;/a&gt; арқылы қатысуға болады.</translation>
     </message>
 </context>
 <context>
@@ -91,7 +91,7 @@
         <location filename="../aboutdialog/lxqtaboutdialog.ui" line="66"/>
         <source>About</source>
         <comment>About dialog, Tab title </comment>
-        <translation>Туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
     <message>
         <location filename="../aboutdialog/lxqtaboutdialog.ui" line="83"/>
